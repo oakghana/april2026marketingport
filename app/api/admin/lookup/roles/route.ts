@@ -1,12 +1,7 @@
 import { type NextRequest, NextResponse } from "next/server"
-import { createClient } from "@supabase/supabase-js"
+import { getSupabaseAdminClient } from "@/lib/supabase/admin-client"
 
-const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, {
-  auth: {
-    autoRefreshToken: false,
-    persistSession: false,
-  },
-})
+export const dynamic = "force-dynamic"
 
 const sanitizeRoleName = (value: string): string => {
   return value
@@ -19,6 +14,7 @@ const sanitizeRoleName = (value: string): string => {
 
 export async function GET() {
   try {
+    const supabase = getSupabaseAdminClient()
     const { data, error } = await supabase
       .from("roles")
       .select("id, name, display_name, description")
@@ -35,6 +31,7 @@ export async function GET() {
 
 export async function POST(request: NextRequest) {
   try {
+    const supabase = getSupabaseAdminClient()
     const body = await request.json()
     const rawName = (body.name || body.display_name || "").toString()
     const name = sanitizeRoleName(rawName)
@@ -69,6 +66,7 @@ export async function POST(request: NextRequest) {
 
 export async function PATCH(request: NextRequest) {
   try {
+    const supabase = getSupabaseAdminClient()
     const body = await request.json()
     const { id } = body
 
@@ -114,6 +112,7 @@ export async function PATCH(request: NextRequest) {
 
 export async function DELETE(request: NextRequest) {
   try {
+    const supabase = getSupabaseAdminClient()
     const { searchParams } = new URL(request.url)
     const id = searchParams.get("id")
 

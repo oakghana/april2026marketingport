@@ -76,7 +76,8 @@ export default function RegionalMarketingApprovalsPage() {
       setError(null)
       
       // Get user's role and location
-      const { data: profile, error: profileError } = await (await import('@/lib/supabase/client')).createBrowserClient()
+      const { getSupabaseBrowserClient } = await import('@/lib/supabase/client')
+      const { data: profile, error: profileError } = await getSupabaseBrowserClient()
         .from('user_profiles')
         .select('id, role_id, location_id')
         .eq('id', user?.id)

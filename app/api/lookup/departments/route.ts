@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server"
 import { createClient } from "@supabase/supabase-js"
 
+export const dynamic = "force-dynamic"
+
 function buildMissingColumnMessage(column: string) {
   return `The departments.${column} column is missing. Run scripts/ADD_LOOKUP_TABLE_SUPPORT.sql in Supabase to add it.`
 }

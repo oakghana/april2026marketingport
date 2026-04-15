@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server"
 import { getSupabaseAdminClient } from "@/lib/supabase/server"
 
+export const dynamic = "force-dynamic"
+
 function buildMissingColumnMessage(table: string, column: string) {
   return `The ${table}.${column} column is missing. Run scripts/ADD_LOOKUP_TABLE_SUPPORT.sql in Supabase to add it.`
 }

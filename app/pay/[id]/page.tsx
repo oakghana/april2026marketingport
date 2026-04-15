@@ -3,6 +3,8 @@ import PaymentWidgetBoundary from '@/components/payments/payment-widget-boundary
 import { calculateInvoiceTotals } from '@/lib/payment-calculations'
 import { getSupabaseAdminClient } from '@/lib/supabase/server'
 
+export const dynamic = 'force-dynamic'
+
 interface InvoiceRow {
   id: string
   invoice_number: string

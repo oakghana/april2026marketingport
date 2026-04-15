@@ -1,15 +1,13 @@
 // Temporary Auth Workaround API Route
 // This bypasses the broken Supabase auth.users trigger by creating users manually
 
-import { createClient } from "@supabase/supabase-js"
+import { getSupabaseAdminClient } from "@/lib/supabase/admin-client"
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
-const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY!
-
-const supabaseAdmin = createClient(supabaseUrl, supabaseServiceKey)
+export const dynamic = "force-dynamic"
 
 export async function POST(request: Request) {
   try {
+    const supabaseAdmin = getSupabaseAdminClient()
     const userData = await request.json()
     const { email, password, full_name, role_name, department_name, location_name } = userData
 

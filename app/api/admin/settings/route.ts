@@ -1,15 +1,11 @@
 import { NextResponse } from "next/server"
-import { createClient } from "@supabase/supabase-js"
+import { getSupabaseAdminClient } from "@/lib/supabase/admin-client"
 
-const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, {
-  auth: {
-    autoRefreshToken: false,
-    persistSession: false,
-  },
-})
+export const dynamic = "force-dynamic"
 
 export async function GET() {
   try {
+    const supabase = getSupabaseAdminClient()
     const { data, error } = await supabase.from("system_settings").select("*").order("key")
 
     if (error) throw error
@@ -54,6 +50,7 @@ export async function GET() {
 
 export async function POST(request: Request) {
   try {
+    const supabase = getSupabaseAdminClient()
     const body = await request.json()
     const { category, settings } = body
 

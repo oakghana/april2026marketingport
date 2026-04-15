@@ -4,7 +4,7 @@ import type React from "react"
 
 import { createContext, useContext, useEffect, useState, useRef, useMemo, useCallback } from "react"
 import { usePathname, useRouter } from "next/navigation"
-import { createBrowserClient } from "@supabase/ssr"
+import { getSupabaseBrowserClient } from "@/lib/supabase/client"
 import { useToast } from "@/hooks/use-toast"
 
 interface UserProfile {
@@ -57,10 +57,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const maxRetries = 3
   const unsubscribeRef = useRef<(() => void) | null>(null)
 
-  const supabase = useMemo(
-    () => createBrowserClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!),
-    [],
-  )
+  const supabase = useMemo(() => getSupabaseBrowserClient(), [])
 
   const fetchUserProfile = async (userId: string): Promise<UserProfile | null> => {
     if (abortController) {

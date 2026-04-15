@@ -1,12 +1,7 @@
 import { NextResponse } from "next/server"
-import { createClient } from "@supabase/supabase-js"
+import { getSupabaseAdminClient } from "@/lib/supabase/admin-client"
 
-const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, {
-  auth: {
-    autoRefreshToken: false,
-    persistSession: false,
-  },
-})
+export const dynamic = "force-dynamic"
 
 function normalizePhone(phone: string) {
   const digits = (phone || "").replace(/\D/g, "")
@@ -26,6 +21,7 @@ function detectProvider(phone: string) {
 
 export async function POST(request: Request) {
   try {
+    const supabase = getSupabaseAdminClient()
     const body = await request.json()
     const phone = String(body.phone || "").trim()
     const amount = Number(body.amount || 1)

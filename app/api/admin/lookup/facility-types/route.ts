@@ -1,15 +1,11 @@
 import { type NextRequest, NextResponse } from "next/server"
-import { createClient } from "@supabase/supabase-js"
+import { getSupabaseAdminClient } from "@/lib/supabase/admin-client"
 
-const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, {
-  auth: {
-    autoRefreshToken: false,
-    persistSession: false,
-  },
-})
+export const dynamic = "force-dynamic"
 
 export async function GET() {
   try {
+    const supabase = getSupabaseAdminClient()
     const { data, error } = await supabase
       .from("facility_types")
       .select("*")
@@ -27,6 +23,7 @@ export async function GET() {
 
 export async function POST(request: NextRequest) {
   try {
+    const supabase = getSupabaseAdminClient()
     const body = await request.json()
 
     const { data, error } = await supabase
@@ -50,6 +47,7 @@ export async function POST(request: NextRequest) {
 
 export async function PATCH(request: NextRequest) {
   try {
+    const supabase = getSupabaseAdminClient()
     const body = await request.json()
     const { id, ...updates } = body
 
@@ -66,6 +64,7 @@ export async function PATCH(request: NextRequest) {
 
 export async function DELETE(request: NextRequest) {
   try {
+    const supabase = getSupabaseAdminClient()
     const { searchParams } = new URL(request.url)
     const id = searchParams.get("id")
 

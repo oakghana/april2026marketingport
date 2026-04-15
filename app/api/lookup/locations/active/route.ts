@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server"
 import { getSupabaseAdminClient } from "@/lib/supabase/server"
 
+export const dynamic = "force-dynamic"
+
 // Separate endpoint for fetching only active locations (for client dropdowns)
 export async function GET() {
   try {
