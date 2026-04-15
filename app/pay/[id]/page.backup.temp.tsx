@@ -1,0 +1,1 @@
+Temporary backup of pay page before minimal crash isolation. Restore from git or chat history if needed.

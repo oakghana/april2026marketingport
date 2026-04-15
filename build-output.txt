@@ -1,0 +1,356 @@
+
+> my-v0-project@0.1.0 build C:\APRIL2026MARKETING\finalmarketingapp27oct25
+> next build
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   Γû▓ Next.js 16.0.10 (Turbopack)
+   - Environments: .env.local
+   - Experiments (use with caution):
+     ┬╖ optimizePackageImports
+
+ ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+   Creating an optimized production build ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ Γ£ô Compiled successfully in 53s
+   Skipping validation of types
+   Collecting page data using 11 workers ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   Generating static pages using 11 workers (0/206) ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   Generating static pages using 11 workers (51/206) 
+[v0] NewPestRequestPage rendering, user: undefined loading: true
+   Generating static pages using 11 workers (102/206) 
+[v0] NewRequestPage rendering
+   Generating static pages using 11 workers (154/206) 
+ Γ£ô Generating static pages using 11 workers (206/206) in 6.9s
+   Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ ╞Æ /api/accounts/dashboard
+Γö£ ╞Æ /api/admin/dashboard
+Γö£ ╞Æ /api/admin/email-logs
+Γö£ ╞Æ /api/admin/hod-assignments/assign-department-hod
+Γö£ ╞Æ /api/admin/hod-assignments/assign-hod
+Γö£ ╞Æ /api/admin/hod-assignments/assign-location-marketing
+Γö£ ╞Æ /api/admin/hod-assignments/assign-marketing
+Γö£ ╞Æ /api/admin/hod-assignments/clients
+Γö£ ╞Æ /api/admin/hod-assignments/departments
+Γö£ ╞Æ /api/admin/hod-assignments/hods
+Γö£ ╞Æ /api/admin/hod-assignments/locations
+Γö£ ╞Æ /api/admin/hod-assignments/marketing-managers
+Γö£ ╞Æ /api/admin/hod-assignments/staff
+Γö£ ╞Æ /api/admin/lookup/chemicals
+Γö£ ╞Æ /api/admin/lookup/clients
+Γö£ ╞Æ /api/admin/lookup/facility-types
+Γö£ ╞Æ /api/admin/lookup/pest-services
+Γö£ ╞Æ /api/admin/lookup/ranks
+Γö£ ╞Æ /api/admin/lookup/roles
+Γö£ ╞Æ /api/admin/run-migration
+Γö£ ╞Æ /api/admin/settings
+Γö£ ╞Æ /api/admin/stats
+Γö£ ╞Æ /api/admin/sync-workflow-status
+Γö£ ╞Æ /api/admin/test-notifications
+Γö£ ╞Æ /api/admin/test-smtp
+Γö£ ╞Æ /api/admin/test-twilio
+Γö£ ╞Æ /api/approval-history
+Γö£ ╞Æ /api/approvals
+Γö£ ╞Æ /api/approvals/approved
+Γö£ ╞Æ /api/approvals/pending
+Γö£ ╞Æ /api/assignments
+Γö£ ╞Æ /api/assignments/team-members
+Γö£ ╞Æ /api/auth/create-user-workaround
+Γö£ ╞Æ /api/auth/login
+Γö£ ╞Æ /api/auth/otp
+Γö£ ╞Æ /api/auth/profile
+Γö£ ╞Æ /api/auth/register
+Γö£ ╞Æ /api/auth/register-v2
+Γö£ ╞Æ /api/auth/verify-otp
+Γö£ ╞Æ /api/bulk-operations/requests
+Γö£ ╞Æ /api/card-requests
+Γö£ ╞Æ /api/card-requests/[id]
+Γö£ ╞Æ /api/card-requests/[id]/assign
+Γö£ ╞Æ /api/card-requests/[id]/hod-approval
+Γö£ ╞Æ /api/certificates
+Γö£ ╞Æ /api/certificates/[id]
+Γö£ ╞Æ /api/chemicals
+Γö£ ╞Æ /api/client-portal/auth
+Γö£ ╞Æ /api/client-portal/notifications
+Γö£ ╞Æ /api/client-portal/notifications/[id]
+Γö£ ╞Æ /api/clients
+Γö£ ╞Æ /api/communications
+Γö£ ╞Æ /api/create-admin
+Γö£ ╞Æ /api/create-admin/check
+Γö£ ╞Æ /api/cron/process-payment-reminders
+Γö£ ╞Æ /api/dashboard/accounts-stats
+Γö£ ╞Æ /api/dashboard/director-stats
+Γö£ ╞Æ /api/dashboard/hod-stats
+Γö£ ╞Æ /api/dashboard/staff-stats
+Γö£ ╞Æ /api/departments
+Γö£ ╞Æ /api/departments/[id]
+Γö£ ╞Æ /api/director-approvals/[id]
+Γö£ ╞Æ /api/director-approvals/approve-discount/[id]
+Γö£ ╞Æ /api/director-approvals/approved-discount-approvals
+Γö£ ╞Æ /api/director-approvals/pending
+Γö£ ╞Æ /api/director-approvals/pending-discount-approvals
+Γö£ ╞Æ /api/estimate-activity
+Γö£ ╞Æ /api/estimates
+Γö£ ╞Æ /api/estimates/[id]
+Γö£ ╞Æ /api/estimates/[id]/add-jcr
+Γö£ ╞Æ /api/estimates/approvals
+Γö£ ╞Æ /api/estimates/approvals/[id]
+Γö£ ╞Æ /api/estimates/stats
+Γö£ ╞Æ /api/feedback
+Γö£ ╞Æ /api/feedback/[id]
+Γö£ ╞Æ /api/feedback/[id]/assignments
+Γö£ ╞Æ /api/flight-requests
+Γö£ ╞Æ /api/flight-requests/[id]
+Γö£ ╞Æ /api/head-office-marketing/team-members
+Γö£ ╞Æ /api/hod-approvals
+Γö£ ╞Æ /api/hod/approvals
+Γö£ ╞Æ /api/hod/approvals/[id]
+Γö£ ╞Æ /api/hod/dashboard
+Γö£ ╞Æ /api/hod/staff
+Γö£ ╞Æ /api/hotel-requests
+Γö£ ╞Æ /api/hotel-requests/[id]
+Γö£ ╞Æ /api/invoices
+Γö£ ╞Æ /api/invoices/[id]
+Γö£ ╞Æ /api/invoices/[id]/email
+Γö£ ╞Æ /api/invoices/[id]/pdf
+Γö£ ╞Æ /api/invoices/overdue
+Γö£ ╞Æ /api/invoices/pending
+Γö£ ╞Æ /api/invoices/pending-estimates
+Γö£ ╞Æ /api/invoices/search
+Γö£ ╞Æ /api/invoices/send-with-momo
+Γö£ ╞Æ /api/lookup/clients
+Γö£ ╞Æ /api/lookup/departments
+Γö£ ╞Æ /api/lookup/hods
+Γö£ ╞Æ /api/lookup/locations
+Γö£ ╞Æ /api/lookup/locations/active
+Γö£ ╞Æ /api/lookup/meeting-types
+Γö£ ╞Æ /api/lookup/ranks
+Γö£ ╞Æ /api/lookup/roles
+Γö£ ╞Æ /api/lookup/service-types
+Γö£ ╞Æ /api/marketing-assignments
+Γö£ ╞Æ /api/marketing-head/process/[id]
+Γö£ ╞Æ /api/marketing/approval-queue
+Γö£ ╞Æ /api/marketing/assignments/[id]/completion
+Γö£ ╞Æ /api/marketing/certificates
+Γö£ ╞Æ /api/marketing/certificates/[id]
+Γö£ ╞Æ /api/marketing/certificates/generate-pdf
+Γö£ ╞Æ /api/marketing/dashboard-metrics
+Γö£ ╞Æ /api/marketing/meetings/[id]
+Γö£ ╞Æ /api/marketing/my-draft-estimates
+Γö£ ╞Æ /api/marketing/pending-requests
+Γö£ ╞Æ /api/marketing/protocol
+Γö£ ╞Æ /api/marketing/team-members
+Γö£ ╞Æ /api/meeting-requests
+Γö£ ╞Æ /api/meeting-requests/[id]
+Γö£ ╞Æ /api/meeting-requests/[id]/assign
+Γö£ ╞Æ /api/meeting-requests/[id]/hod-approval
+Γö£ ╞Æ /api/notifications
+Γö£ ╞Æ /api/notifications/assignments
+Γö£ ╞Æ /api/notifications/completion
+Γö£ ╞Æ /api/notifications/counts
+Γö£ ╞Æ /api/payment-reminders
+Γö£ ╞Æ /api/payment-summary
+Γö£ ╞Æ /api/payments
+Γö£ ╞Æ /api/payments/[id]
+Γö£ ╞Æ /api/payments/[id]/email
+Γö£ ╞Æ /api/payments/[id]/pdf
+Γö£ ╞Æ /api/payments/[id]/receipt
+Γö£ ╞Æ /api/payments/[id]/receipt/pdf
+Γö£ ╞Æ /api/payments/momo/callback
+Γö£ ╞Æ /api/payments/momo/initiate
+Γö£ ╞Æ /api/payments/momo/status
+Γö£ ╞Æ /api/pest-control-estimates
+Γö£ ╞Æ /api/pest-control-estimates/[id]
+Γö£ ╞Æ /api/pest-control-estimates/[id]/line-items
+Γö£ ╞Æ /api/pest-control-estimates/[id]/pdf
+Γö£ ╞Æ /api/pest-requests
+Γö£ ╞Æ /api/pest-requests/[id]
+Γö£ ╞Æ /api/pest-requests/[id]/assign
+Γö£ ╞Æ /api/pest-requests/[id]/check-estimate-permission
+Γö£ ╞Æ /api/pest-requests/[id]/claim
+Γö£ ╞Æ /api/pest-requests/[id]/complete
+Γö£ ╞Æ /api/pest-requests/[id]/hod-approval
+Γö£ ╞Æ /api/pest-requests/[id]/self-assign
+Γö£ ╞Æ /api/pest-requests/[id]/workflow
+Γö£ ╞Æ /api/pest-requests/assign
+Γö£ ╞Æ /api/pest-requests/non-staff-count
+Γö£ ╞Æ /api/regional-hod/approve-estimate/[id]
+Γö£ ╞Æ /api/regional-hod/approve-team/[id]
+Γö£ ╞Æ /api/regional-hod/pending-approvals
+Γö£ ╞Æ /api/regional-hod/pending-estimate-approvals
+Γö£ ╞Æ /api/regional-marketing-approvals
+Γö£ ╞Æ /api/regional-marketing-approvals/[id]
+Γö£ ╞Æ /api/regional-marketing-head/pending-approvals
+Γö£ ╞Æ /api/regional-marketing/assign-team/[id]
+Γö£ ╞Æ /api/reports/card-requests
+Γö£ ╞Æ /api/reports/flight-requests
+Γö£ ╞Æ /api/reports/hotel-requests
+Γö£ ╞Æ /api/reports/meeting-requests
+Γö£ ╞Æ /api/reports/pest-requests
+Γö£ ╞Æ /api/requests/[id]/claim
+Γö£ ╞Æ /api/requests/[id]/claim-status
+Γö£ ╞Æ /api/requests/[id]/release
+Γö£ ╞Æ /api/roles
+Γö£ ╞Æ /api/send-estimate
+Γö£ ╞Æ /api/service-certificates
+Γö£ ╞Æ /api/service-certificates/[id]
+Γö£ ╞Æ /api/service-certificates/[id]/pdf
+Γö£ ╞Æ /api/setup/complete
+Γö£ ╞Æ /api/test-email
+Γö£ ╞Æ /api/test-user-fetch
+Γö£ ╞Æ /api/top-management-protocols
+Γö£ ╞Æ /api/top-management-protocols/[id]/approve
+Γö£ ╞Æ /api/top-management-protocols/applications
+Γö£ ╞Æ /api/upload
+Γö£ ╞Æ /api/user-requests
+Γö£ ╞Æ /api/user/my-hod
+Γö£ ╞Æ /api/user/profile-quick
+Γö£ ╞Æ /api/users
+Γö£ ╞Æ /api/users/[id]
+Γö£ ╞Æ /api/users/[id]/password
+Γö£ Γùï /client-portal
+Γö£ Γùï /create-admin
+Γö£ Γùï /dashboard
+Γö£ Γùï /dashboard/accounts
+Γö£ Γùï /dashboard/admin/email-logs
+Γö£ Γùï /dashboard/admin/email-templates
+Γö£ Γùï /dashboard/admin/hod-assignment
+Γö£ Γùï /dashboard/admin/hod-assignments
+Γö£ Γùï /dashboard/admin/import-export
+Γö£ Γùï /dashboard/admin/lookup
+Γö£ Γùï /dashboard/admin/roles
+Γö£ Γùï /dashboard/admin/settings
+Γö£ Γùï /dashboard/admin/sync-workflow
+Γö£ Γùï /dashboard/admin/users
+Γö£ ╞Æ /dashboard/admin/users/[id]/edit
+Γö£ Γùï /dashboard/admin/users/create
+Γö£ Γùï /dashboard/approval-history
+Γö£ Γùï /dashboard/approvals
+Γö£ Γùï /dashboard/card-requests
+Γö£ ╞Æ /dashboard/card-requests/[id]
+Γö£ ╞Æ /dashboard/card-requests/[id]/edit
+Γö£ Γùï /dashboard/card-requests/new
+Γö£ Γùï /dashboard/categories
+Γö£ Γùï /dashboard/certificates
+Γö£ ╞Æ /dashboard/certificates/[id]
+Γö£ Γùï /dashboard/chemicals
+Γö£ ╞Æ /dashboard/chemicals/[id]/edit
+Γö£ Γùï /dashboard/clients
+Γö£ Γùï /dashboard/communications
+Γö£ Γùï /dashboard/communications/campaigns/new
+Γö£ Γùï /dashboard/communications/new
+Γö£ Γùï /dashboard/director-approvals
+Γö£ Γùï /dashboard/director-discount-approvals
+Γö£ Γùï /dashboard/estimate-approvals
+Γö£ Γùï /dashboard/estimates
+Γö£ Γùï /dashboard/estimates/create
+Γö£ ╞Æ /dashboard/estimates/edit/[id]
+Γö£ Γùï /dashboard/estimates/generate
+Γö£ ╞Æ /dashboard/estimates/view/[id]
+Γö£ Γùï /dashboard/feedback
+Γö£ ╞Æ /dashboard/feedback/[id]
+Γö£ Γùï /dashboard/feedback/review
+Γö£ Γùï /dashboard/feedback/submit
+Γö£ Γùï /dashboard/head-office-marketing
+Γö£ Γùï /dashboard/help
+Γö£ Γùï /dashboard/hod
+Γö£ Γùï /dashboard/hod-approvals
+Γö£ Γùï /dashboard/hod/approvals
+Γö£ Γùï /dashboard/hod/performance
+Γö£ Γùï /dashboard/hod/reports
+Γö£ Γùï /dashboard/hod/requests
+Γö£ Γùï /dashboard/hod/staff
+Γö£ Γùï /dashboard/invoices
+Γö£ ╞Æ /dashboard/invoices/[id]
+Γö£ ╞Æ /dashboard/invoices/[id]/edit
+Γö£ Γùï /dashboard/invoices/all
+Γö£ Γùï /dashboard/invoices/new
+Γö£ Γùï /dashboard/invoices/pending
+Γö£ Γùï /dashboard/invoices/raise
+Γö£ Γùï /dashboard/marketing
+Γö£ Γùï /dashboard/marketing/approvals
+Γö£ Γùï /dashboard/marketing/certificates
+Γö£ ╞Æ /dashboard/marketing/certificates/[id]
+Γö£ ╞Æ /dashboard/marketing/certificates/[id]/edit
+Γö£ Γùï /dashboard/marketing/certificates/create
+Γö£ Γùï /dashboard/marketing/director-requests
+Γö£ Γùï /dashboard/marketing/flights
+Γö£ ╞Æ /dashboard/marketing/flights/[id]
+Γö£ ╞Æ /dashboard/marketing/flights/[id]/edit
+Γö£ Γùï /dashboard/marketing/flights/new
+Γö£ Γùï /dashboard/marketing/hotels
+Γö£ ╞Æ /dashboard/marketing/hotels/[id]
+Γö£ ╞Æ /dashboard/marketing/hotels/[id]/edit
+Γö£ Γùï /dashboard/marketing/hotels/new
+Γö£ Γùï /dashboard/marketing/increase-requests
+Γö£ Γùï /dashboard/marketing/meetings
+Γö£ ╞Æ /dashboard/marketing/meetings/[id]
+Γö£ ╞Æ /dashboard/marketing/meetings/[id]/edit
+Γö£ Γùï /dashboard/marketing/meetings/new
+Γö£ Γùï /dashboard/marketing/pending-requests
+Γö£ Γùï /dashboard/marketing/protocol
+Γö£ Γùï /dashboard/meeting-requests
+Γö£ Γùï /dashboard/meeting-requests/new
+Γö£ Γùï /dashboard/my-requests
+Γö£ Γùï /dashboard/payment-reminders
+Γö£ Γùï /dashboard/payment-summary
+Γö£ Γùï /dashboard/payments
+Γö£ ╞Æ /dashboard/payments/[id]
+Γö£ ╞Æ /dashboard/payments/[id]/receipt
+Γö£ ╞Æ /dashboard/payments/[id]/refund
+Γö£ Γùï /dashboard/payments/make-payment
+Γö£ Γùï /dashboard/payments/new
+Γö£ Γùï /dashboard/payments/receipts
+Γö£ Γùï /dashboard/payments/reminders
+Γö£ Γùï /dashboard/payments/summary
+Γö£ Γùï /dashboard/pest-requests
+Γö£ ╞Æ /dashboard/pest-requests/[id]
+Γö£ ╞Æ /dashboard/pest-requests/[id]/edit
+Γö£ Γùï /dashboard/pest-requests/new
+Γö£ Γùï /dashboard/profile
+Γö£ Γùï /dashboard/regional-hod-approvals
+Γö£ Γùï /dashboard/regional-hod-estimate-approvals
+Γö£ Γùï /dashboard/regional-marketing-approvals
+Γö£ Γùï /dashboard/reports
+Γö£ ╞Æ /dashboard/request-status/[id]
+Γö£ Γùï /dashboard/requests
+Γö£ ╞Æ /dashboard/requests/[id]
+Γö£ Γùï /dashboard/requests/new
+Γö£ Γùï /dashboard/test-notifications
+Γö£ Γùï /dashboard/top-management-protocols
+Γö£ Γùï /dashboard/user-requests
+Γö£ Γùï /help
+Γö£ ╞Æ /pay/[id]
+Γö£ Γùï /setup
+Γö£ Γùï /setup-users
+Γöö Γùï /welcome
+
+
+╞Æ Proxy (Middleware)
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estimate - Quality Control Company Limited</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.6; 
+      color: #1f2937; 
+      background-color: #f9fafb; 
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .email-wrapper { 
+      width: 100%; 
+      background-color: #f9fafb; 
+      padding: 40px 20px; 
+    }
+    .email-container { 
+      max-width: 680px; 
+      margin: 0 auto; 
+      background: #ffffff; 
+      border-radius: 12px; 
+      overflow: hidden;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    }
+    .email-header { 
+      background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); 
+      padding: 48px 40px;
+      text-align: center;
+      position: relative;
+    }
+    .header-decoration {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #fbbf24, #f59e0b, #ef4444, #ec4899, #8b5cf6, #3b82f6);
+    }
+    .company-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+    .estimate-number { 
+      font-size: 36px; 
+      font-weight: 800; 
+      color: #ffffff; 
+      margin: 12px 0;
+      letter-spacing: -1px;
+    }
+    .estimate-subtitle {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 400;
+    }
+    .email-body { 
+      padding: 48px 40px; 
+    }
+    .greeting { 
+      font-size: 18px; 
+      font-weight: 600;
+      margin-bottom: 24px; 
+      color: #111827;
+    }
+    .message-card { 
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+      padding: 24px; 
+      border-radius: 8px; 
+      margin: 24px 0; 
+      border: 1px solid #bae6fd;
+      position: relative;
+    }
+    .message-card::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, #3b82f6, #2563eb);
+      border-radius: 8px 0 0 8px;
+    }
+    .message-text {
+      color: #1e3a8a;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .estimate-card { 
+      background: #ffffff;
+      border: 2px solid #e5e7eb; 
+      border-radius: 12px; 
+      margin: 32px 0; 
+      overflow: hidden;
+    }
+    .card-header { 
+      background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+      padding: 20px 28px; 
+      border-bottom: 2px solid #e5e7eb;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .card-icon {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+    .card-title { 
+      font-weight: 700; 
+      font-size: 16px;
+      color: #111827;
+      margin: 0;
+    }
+    .card-body { 
+      padding: 28px; 
+    }
+    .info-grid {
+      display: table;
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0 8px;
+    }
+    .info-row { 
+      display: table-row;
+    }
+    .info-label { 
+      display: table-cell;
+      color: #6b7280; 
+      font-size: 14px;
+      padding: 10px 16px 10px 0;
+      width: 45%;
+    }
+    .info-value { 
+      display: table-cell;
+      font-weight: 600; 
+      color: #111827;
+      font-size: 14px;
+      text-align: right;
+      padding: 10px 0;
+    }
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+      margin: 16px 0;
+    }
+    .amount-row {
+      background: #f9fafb;
+      border-radius: 8px;
+      padding: 4px 0 !important;
+    }
+    .total-row {
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+      border: 2px solid #3b82f6;
+      border-radius: 8px;
+      padding: 4px 0 !important;
+      margin-top: 16px !important;
+    }
+    .total-row .info-label,
+    .total-row .info-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1e40af;
+      padding-top: 14px;
+      padding-bottom: 14px;
+    }
+    .discount-value { color: #dc2626 !important; }
+    .commission-value { color: #16a34a !important; }
+    .tax-value { color: #7c3aed !important; }
+    .notes-box {
+      margin-top: 24px;
+      padding: 20px;
+      background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+      border-left: 4px solid #f59e0b;
+      border-radius: 8px;
+    }
+    .notes-title {
+      font-weight: 700;
+      color: #92400e;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    .notes-text {
+      color: #78350f;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .action-section { 
+      text-align: center; 
+      margin: 40px 0; 
+      padding: 32px 24px; 
+      background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+      border-radius: 12px;
+      border: 2px dashed #cbd5e1;
+    }
+    .action-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 16px;
+    }
+    .action-subtitle {
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 24px;
+    }
+    .button-group {
+      display: inline-flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn { 
+      display: inline-block; 
+      padding: 14px 32px; 
+      text-decoration: none; 
+      border-radius: 8px; 
+      font-weight: 600; 
+      font-size: 15px; 
+      transition: all 0.3s ease;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary { 
+      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      color: #ffffff !important; 
+      box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);
+    }
+    .btn-primary:hover { 
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.4);
+    }
+    .btn-secondary { 
+      background: #ffffff;
+      color: #2563eb !important; 
+      border: 2px solid #3b82f6;
+    }
+    .btn-secondary:hover { 
+      background: #eff6ff; 
+      transform: translateY(-2px);
+    }
+    .info-box { 
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      border: 1px solid #86efac; 
+      border-radius: 10px; 
+      padding: 24px; 
+      margin: 32px 0; 
+    }
+    .info-box-title { 
+      font-weight: 700; 
+      color: #065f46; 
+      margin-bottom: 12px;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .info-box-list { 
+      color: #047857; 
+      font-size: 14px;
+      line-height: 2;
+      margin-left: 8px;
+    }
+    .thank-you-section {
+      text-align: center;
+      padding: 32px 24px;
+      background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%);
+      border-radius: 12px;
+      margin-top: 32px;
+    }
+    .thank-you-text {
+      font-size: 16px;
+      color: #6b21a8;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .thank-you-subtext {
+      font-size: 14px;
+      color: #7c3aed;
+    }
+    .footer { 
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #e2e8f0; 
+      padding: 40px 40px 32px; 
+      text-align: center; 
+    }
+    .footer-logo {
+      font-size: 22px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    .footer-tagline {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-bottom: 24px;
+    }
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin: 24px 0;
+    }
+    .contact-item {
+      font-size: 13px;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .footer-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #334155, transparent);
+      margin: 24px 0;
+    }
+    .footer-note { 
+      font-size: 12px; 
+      color: #94a3b8;
+      line-height: 1.6;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    @media only screen and (max-width: 600px) {
+      .email-wrapper { padding: 20px 10px; }
+      .email-header { padding: 32px 24px; }
+      .email-body { padding: 32px 24px; }
+      .estimate-number { font-size: 28px; }
+      .button-group { flex-direction: column; width: 100%; }
+      .btn { width: 100%; }
+      .contact-grid { flex-direction: column; gap: 12px; }
+      .info-label, .info-value { display: block; width: 100%; text-align: left; padding: 6px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="email-container">
+      <div class="header-decoration"></div>
+      <div class="email-header">
+        <div class="company-badge">QCCOBOD</div>
+        <div class="estimate-number">JCR-2024-001</div>
+        <div class="estimate-subtitle">Service Estimate for Pest Control</div>
+      </div>
+      
+      <div class="email-body">
+        <div class="greeting">
+          Hello Client Name 👋
+        </div>
+        
+        <div class="message-card">
+          <div class="message-text">
+            Your custom message goes here...
+          </div>
+        </div>
+        
+        <div class="action-section">
+          <div class="action-title">Access Your Estimate</div>
+          <div class="action-subtitle">View online or download a PDF copy for your records</div>
+          <div class="button-group">
+            <a href="#" class="btn btn-primary">🔍 View Estimate</a>
+            <a href="#" class="btn btn-secondary">📥 Download PDF</a>
+          </div>
+        </div>
+        
+        <div class="info-box">
+          <div class="info-box-title">
+            <span>✨</span>
+            <span>What Happens Next?</span>
+          </div>
+          <div class="info-box-list">
+            ✓ Review your estimate details carefully<br>
+            ✓ Download or save a copy for your records<br>
+            ✓ Contact us if you have any questions<br>
+            ✓ We'll begin work upon your approval
+          </div>
+        </div>
+        
+        <div class="thank-you-section">
+          <div class="thank-you-text">Thank You for Choosing Us!</div>
+          <div class="thank-you-subtext">We're committed to providing exceptional service and value</div>
+        </div>
+      </div>
+      
+      <div class="footer">
+        <div class="footer-logo">QUALITY CONTROL COMPANY LIMITED</div>
+        <div class="footer-tagline">Professional Pest Control Services - QCCOBOD</div>
+        
+        <div class="contact-grid">
+          <div class="contact-item">📍 P.O BOX M54, ACCRA</div>
+          <div class="contact-item">🌐 www.qccgh.com</div>
+          <div class="contact-item">📧 info@qccgh.com</div>
+          <div class="contact-item">📞 +233-571-461-114</div>
+          <div class="contact-item">📋 GA-105-8378</div>
+        </div>
+        
+        <div class="footer-divider"></div>
+        
+        <div class="footer-note">
+          This is an automated notification. Please do not reply to this email.<br>
+          For inquiries, reach out to our team at info@qccgh.com or call us at +233-571-461-114
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
